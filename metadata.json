@@ -1,0 +1,6 @@
+{
+  "name": "GigLink",
+  "description": "A responsive platform connecting music bands and artists with venues, featuring multilingual Hebrew (RTL) and English support, rich EPK profiles, and search filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
